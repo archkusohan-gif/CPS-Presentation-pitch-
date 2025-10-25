@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Parking Solutions - Presentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation Controls -->
+        <div class="controls">
+            <button class="nav-btn prev-btn" id="prevBtn" aria-label="Previous slide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            <button class="nav-btn next-btn" id="nextBtn" aria-label="Next slide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Top Controls -->
+        <div class="top-controls">
+            <div class="slide-counter" id="slideCounter">Slide 1 / 17</div>
+            <div class="control-buttons">
+                <button class="control-btn" id="playPauseBtn" aria-label="Play/Pause">
+                    <svg class="play-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                    <svg class="pause-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="display:none;">
+                        <rect x="6" y="4" width="4" height="16"></rect>
+                        <rect x="14" y="4" width="4" height="16"></rect>
+                    </svg>
+                </button>
+                <select class="control-btn speed-select" id="speedSelect">
+                    <option value="3000">3s</option>
+                    <option value="5000" selected>5s</option>
+                    <option value="10000">10s</option>
+                </select>
+                <button class="control-btn" id="fullscreenBtn" aria-label="Fullscreen">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Slides -->
+        <div class="slides-wrapper" id="slidesWrapper">
+            <!-- Slide 1: Title -->
+            <div class="slide active" data-slide="1">
+                <div class="slide-content slide-1">
+                    <div class="particles"></div>
+                    <div class="logo-container animate-fade-in">
+                        <div class="logo">P</div>
+                    </div>
+                    <h1 class="company-name animate-slide-up">Creative Parking Solutions</h1>
+                    <p class="tagline animate-slide-up delay-1">Smart Parking. Real Results.</p>
+                    <div class="floating-icons">
+                        <span class="float-icon">$</span>
+                        <span class="float-icon arrow">↑</span>
+                        <span class="float-icon">$</span>
+                        <span class="float-icon arrow">↑</span>
+                    </div>
+                    <p class="bottom-text animate-pulse delay-2">Increase Your Revenue by 35-50% in 90 Days</p>
+                    <p class="website animate-fade-in delay-3">creativeparkingsolutions.com</p>
+                </div>
+            </div>
+
+            <!-- Slide 2: The Problem -->
+            <div class="slide" data-slide="2">
+                <div class="slide-content slide-2">
+                    <h2 class="slide-title animate-zoom-in">Your Garage is Bleeding Money</h2>
+                    <div class="split-layout">
+                        <div class="left-panel">
+                            <div class="garage-visual dark-garage"></div>
+                            <div class="loss-amount animate-counter">-$85,000/Year</div>
+                        </div>
+                        <div class="right-panel">
+                            <div class="problem-box animate-slide-in delay-1">
+                                <div class="problem-icon">🅿️</div>
+                                <p>40% Occupancy Loss</p>
+                            </div>
+                            <div class="problem-box animate-slide-in delay-2">
+                                <div class="problem-icon">❌</div>
+                                <p>No-Shows Cost $50K+/Year</p>
+                            </div>
+                            <div class="problem-box animate-slide-in delay-3">
+                                <div class="problem-icon">📋</div>
+                                <p>Manual Tracking = $200/day Labor</p>
+                            </div>
+                            <div class="problem-box animate-slide-in delay-4">
+                                <div class="problem-icon">⚠️</div>
+                                <p>Unauthorized Parking = 15% Revenue Loss</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bottom-banner animate-slide-up delay-5">
+                        Every Empty Spot = $35-50 Lost Revenue Per Day
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Transformation -->
+            <div class="slide" data-slide="3">
+                <div class="slide-content slide-3">
+                    <h2 class="slide-title animate-fade-in">Transform Your Revenue in 90 Days</h2>
+                    <div class="before-after">
+                        <div class="comparison-box before">
+                            <div class="icon sad">😞</div>
+                            <h3>Before</h3>
+                            <p class="metric">65% Occupancy</p>
+                            <p class="revenue">$180K Annual Revenue</p>
+                        </div>
+                        <div class="arrow-container">
+                            <div class="growth-arrow animate-grow">
+                                <span class="arrow-line">→</span>
+                                <span class="increase-amount animate-counter">+$85,000</span>
+                                <span class="increase-label">Annual Increase</span>
+                            </div>
+                        </div>
+                        <div class="comparison-box after">
+                            <div class="icon happy">🎉</div>
+                            <h3>After</h3>
+                            <p class="metric">92% Occupancy</p>
+                            <p class="revenue">$265K+ Annual Revenue</p>
+                        </div>
+                    </div>
+                    <div class="profit-drivers">
+                        <div class="driver animate-fade-in delay-1">
+                            <span class="checkmark">✓</span>
+                            <span>27% More Occupancy = +$45,000</span>
+                        </div>
+                        <div class="driver animate-fade-in delay-2">
+                            <span class="checkmark">✓</span>
+                            <span>Eliminate No-Shows = +$25,000</span>
+                        </div>
+                        <div class="driver animate-fade-in delay-3">
+                            <span class="checkmark">✓</span>
+                            <span>Reduce Labor Costs = +$15,000</span>
+                        </div>
+                    </div>
+                    <div class="roi-badge animate-spin-in delay-4">ROI: 425% Year 1</div>
+                    <div class="testimonial animate-fade-in delay-5">
+                        <span class="quote">"</span>We added $6,800/month in just 90 days<span class="quote">"</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: CPS Engine -->
+            <div class="slide" data-slide="4">
+                <div class="slide-content slide-4">
+                    <h2 class="slide-title animate-fade-in">The CPS Profit Engine</h2>
+                    <div class="orbital-system">
+                        <div class="central-hub animate-pulse">CPS<br>PLATFORM</div>
+                        <div class="orbit-element green animate-orbit delay-1">
+                            <div class="element-content">
+                                <strong>Revenue Maximizer</strong>
+                                <span>$25K+ Added Annually</span>
+                            </div>
+                        </div>
+                        <div class="orbit-element blue animate-orbit delay-2">
+                            <div class="element-content">
+                                <strong>Efficiency Booster</strong>
+                                <span>$15K Labor Saved</span>
+                            </div>
+                        </div>
+                        <div class="orbit-element purple animate-orbit delay-3">
+                            <div class="element-content">
+                                <strong>Intelligence Center</strong>
+                                <span>Zero Double-Booking</span>
+                            </div>
+                        </div>
+                        <div class="orbit-element gold animate-orbit delay-4">
+                            <div class="element-content">
+                                <strong>Profit Analyzer</strong>
+                                <span>$30K+ Hidden Revenue</span>
+                            </div>
+                        </div>
+                        <div class="orbit-element orange animate-orbit delay-5">
+                            <div class="element-content">
+                                <strong>Customer Magnet</strong>
+                                <span>40% More Repeat</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="total-profit animate-counter delay-6">
+                        Total Annual Profit Increase: $85K-$120K
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Revenue Maximizer -->
+            <div class="slide" data-slide="5">
+                <div class="slide-content slide-5">
+                    <h2 class="slide-title animate-fade-in">Fill Every Spot. Maximize Every Dollar.</h2>
+                    <div class="parking-grid">
+                        <div class="spot available"></div>
+                        <div class="spot reserved"></div>
+                        <div class="spot premium"></div>
+                        <div class="spot occupied"></div>
+                        <div class="spot available"></div>
+                        <div class="spot reserved"></div>
+                        <div class="spot occupied"></div>
+                        <div class="spot premium"></div>
+                        <div class="spot available"></div>
+                        <div class="spot occupied"></div>
+                        <div class="spot reserved"></div>
+                        <div class="spot available"></div>
+                    </div>
+                    <div class="occupancy-stats">
+                        <div class="stat">
+                            <span class="before-stat">68%</span>
+                            <span class="arrow">→</span>
+                            <span class="after-stat">92%</span>
+                            <span class="label">Occupancy</span>
+                        </div>
+                    </div>
+                    <div class="calculation animate-fade-in delay-2">
+                        <p class="calc-text">50 spots × $35/day × 24% increase</p>
+                        <p class="calc-result animate-counter">= +$45,000/year</p>
+                        <p class="calc-monthly animate-counter">+$3,750/month</p>
+                    </div>
+                    <div class="badges">
+                        <span class="badge animate-bounce delay-3">No Empty Spots</span>
+                        <span class="badge animate-bounce delay-4">Premium Peak Pricing</span>
+                        <span class="badge animate-bounce delay-5">Guaranteed Revenue</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Efficiency Booster -->
+            <div class="slide" data-slide="6">
+                <div class="slide-content slide-6">
+                    <h2 class="slide-title animate-fade-in">Cut Labor Costs by $15,000+/Year</h2>
+                    <div class="comparison-layout">
+                        <div class="before-panel">
+                            <h3>Before</h3>
+                            <div class="chaos-icon">😰📋</div>
+                            <p class="cost-before">$36,500/year</p>
+                            <p class="description">Manual tracking, errors, delays</p>
+                        </div>
+                        <div class="after-panel">
+                            <h3>After</h3>
+                            <div class="automated-icon">⚡🚗</div>
+                            <p class="savings-after">$15,000+ savings</p>
+                            <p class="description">QR automation, 3-second entry</p>
+                        </div>
+                    </div>
+                    <div class="metrics-badges">
+                        <div class="metric-badge animate-bounce delay-1">
+                            <strong>90%</strong>
+                            <span>Faster Entry/Exit</span>
+                        </div>
+                        <div class="metric-badge animate-bounce delay-2">
+                            <strong>0</strong>
+                            <span>Manual Errors</span>
+                        </div>
+                        <div class="metric-badge animate-bounce delay-3">
+                            <strong>100%</strong>
+                            <span>Payment Accuracy</span>
+                        </div>
+                    </div>
+                    <div class="roi-box animate-fade-in delay-4">
+                        <p>CPS costs $2,400/year | Labor savings $15K+</p>
+                        <p class="net-profit">Net profit: $12,600</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Intelligence Center -->
+            <div class="slide" data-slide="7">
+                <div class="slide-content slide-7">
+                    <h2 class="slide-title animate-fade-in">Your Profit Command Center</h2>
+                    <div class="dashboard">
+                        <div class="metrics-bar">
+                            <div class="metric-item">
+                                <span class="metric-label">Occupancy</span>
+                                <span class="metric-value animate-counter">89%</span>
+                                <div class="gauge"><div class="gauge-fill" style="width: 89%"></div></div>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Current Revenue</span>
+                                <span class="metric-value animate-counter">$1,750</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Projected EOD</span>
+                                <span class="metric-value animate-counter">$1,925</span>
+                            </div>
+                        </div>
+                        <div class="garage-map">
+                            <div class="map-spot occupied"></div>
+                            <div class="map-spot available"></div>
+                            <div class="map-spot occupied"></div>
+                            <div class="map-spot reserved"></div>
+                            <div class="map-spot occupied"></div>
+                            <div class="map-spot occupied"></div>
+                            <div class="map-spot available"></div>
+                            <div class="map-spot occupied"></div>
+                        </div>
+                        <div class="integration-status">
+                            <span class="status-item">✓ Sensors</span>
+                            <span class="status-item">✓ Cameras</span>
+                            <span class="status-item">✓ Payment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Profit Analyzer -->
+            <div class="slide" data-slide="8">
+                <div class="slide-content slide-8">
+                    <h2 class="slide-title animate-fade-in">Your Personal Parking CFO</h2>
+                    <div class="analytics-dashboard">
+                        <div class="revenue-chart">
+                            <canvas id="revenueChart"></canvas>
+                        </div>
+                        <div class="breakdown-chart">
+                            <canvas id="breakdownChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="hidden-revenue animate-pulse delay-2">
+                        Hidden Revenue Identified: <span class="amount animate-counter">$32,400/Year</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Customer Journey -->
+            <div class="slide" data-slide="9">
+                <div class="slide-content slide-9">
+                    <h2 class="slide-title animate-fade-in">Happy Customers = More Profit</h2>
+                    <div class="journey-flow">
+                        <div class="journey-stage animate-slide-in delay-1">
+                            <div class="stage-icon">🔍</div>
+                            <h4>Discovery</h4>
+                            <p class="rating">4.8★</p>
+                            <p class="impact">+40% visibility</p>
+                        </div>
+                        <div class="journey-stage animate-slide-in delay-2">
+                            <div class="stage-icon">📱</div>
+                            <h4>Booking</h4>
+                            <p class="rating">85% conversion</p>
+                            <p class="impact">+$2,100/month</p>
+                        </div>
+                        <div class="journey-stage animate-slide-in delay-3">
+                            <div class="stage-icon">🚗</div>
+                            <h4>Arrival</h4>
+                            <p class="rating">73% return</p>
+                            <p class="impact">+$15,000/year</p>
+                        </div>
+                        <div class="journey-stage animate-slide-in delay-4">
+                            <div class="stage-icon">💬</div>
+                            <h4>During Stay</h4>
+                            <p class="rating">30% extend</p>
+                            <p class="impact">+$9,600/year</p>
+                        </div>
+                        <div class="journey-stage animate-slide-in delay-5">
+                            <div class="stage-icon">⭐</div>
+                            <h4>Exit</h4>
+                            <p class="rating">+25 customers/mo</p>
+                            <p class="impact">+$3,500/month</p>
+                        </div>
+                        <div class="journey-stage animate-slide-in delay-6">
+                            <div class="stage-icon">🏆</div>
+                            <h4>Loyalty</h4>
+                            <p class="rating">Members</p>
+                            <p class="impact">+$26,400/year</p>
+                        </div>
+                    </div>
+                    <div class="bottom-metrics">
+                        <span>4.8★ Rating</span> | <span>73% Return</span> | <span>89% Recommend</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: ROI Breakdown -->
+            <div class="slide" data-slide="10">
+                <div class="slide-content slide-10">
+                    <h2 class="slide-title animate-fade-in">The Numbers Don't Lie</h2>
+                    <div class="investment-banner">
+                        <span>Investment: $200/month</span> | 
+                        <span>Return: $85K-$120K/year</span> | 
+                        <span class="roi-highlight">ROI: 3,540%</span>
+                    </div>
+                    <div class="financial-table">
+                        <div class="table-section">
+                            <h3>REVENUE INCREASES</h3>
+                            <div class="table-row animate-slide-in delay-1">
+                                <span>Occupancy Optimization (65%→92%)</span>
+                                <span class="amount">+$45,000</span>
+                            </div>
+                            <div class="table-row animate-slide-in delay-2">
+                                <span>Eliminate No-Shows</span>
+                                <span class="amount">+$25,000</span>
+                            </div>
+                            <div class="table-row animate-slide-in delay-3">
+                                <span>Dynamic Pricing</span>
+                                <span class="amount">+$12,000</span>
+                            </div>
+                            <div class="table-row animate-slide-in delay-4">
+                                <span>Monthly Memberships</span>
+                                <span class="amount">+$26,400</span>
+                            </div>
+                            <div class="table-row animate-slide-in delay-5">
+                                <span>Customer Retention</span>
+                                <span class="amount">+$18,000</span>
+                            </div>
+                            <div class="subtotal">Subtotal: $126,400</div>
+                        </div>
+                        <div class="table-section">
+                            <h3>COST SAVINGS</h3>
+                            <div class="table-row animate-slide-in delay-6">
+                                <span>Labor Automation</span>
+                                <span class="amount">+$15,000</span>
+                            </div>
+                            <div class="table-row animate-slide-in delay-7">
+                                <span>Eliminate Errors</span>
+                                <span class="amount">+$4,800</span>
+                            </div>
+                            <div class="table-row animate-slide-in delay-8">
+                                <span>Processing Time</span>
+                                <span class="amount">+$2,400</span>
+                            </div>
+                            <div class="subtotal">Subtotal: $22,200</div>
+                        </div>
+                    </div>
+                    <div class="final-calculation animate-fade-in delay-9">
+                        <p>$148,600 - $2,400 = <span class="net-amount animate-counter">$146,200/year</span></p>
+                    </div>
+                    <div class="breakeven-badge animate-spin-in delay-10">Break-Even: 12 Days</div>
+                </div>
+            </div>
+
+            <!-- Slide 11: Market Opportunity -->
+            <div class="slide" data-slide="11">
+                <div class="slide-content slide-11">
+                    <h2 class="slide-title animate-fade-in">The $2 Billion NYC Opportunity</h2>
+                    <div class="market-layout">
+                        <div class="stats-panel">
+                            <div class="stat-item animate-counter delay-1">
+                                <strong>4,000+</strong>
+                                <span>Parking Garages</span>
+                            </div>
+                            <div class="stat-item animate-counter delay-2">
+                                <strong>1.6 Million</strong>
+                                <span>Parking Spaces</span>
+                            </div>
+                            <div class="stat-item animate-counter delay-3">
+                                <strong>$2B+</strong>
+                                <span>Annual Market</span>
+                            </div>
+                            <div class="stat-item animate-counter delay-4">
+                                <strong>80%</strong>
+                                <span>Independent Operators</span>
+                            </div>
+                        </div>
+                        <div class="map-visual">
+                            <div class="city-map">🗽 NYC</div>
+                            <div class="heat-zones">
+                                <div class="zone red">Manhattan</div>
+                                <div class="zone orange">Brooklyn/Queens</div>
+                                <div class="zone yellow">Outer Boroughs</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="capture-calc animate-fade-in delay-5">
+                        <p>Capture 2.5% (100 garages) = <span class="highlight">$240K-$500K</span> annual CPS revenue</p>
+                    </div>
+                    <div class="expansion-timeline">
+                        <div class="timeline-item">Q1-Q2 2026: NYC</div>
+                        <div class="timeline-item">Q3-Q4 2026: LA + Chicago</div>
+                        <div class="timeline-item">2027: National Expansion</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 12: Pricing Tiers -->
+            <div class="slide" data-slide="12">
+                <div class="slide-content slide-12">
+                    <h2 class="slide-title animate-fade-in">Transparent Pricing. Unbeatable Value.</h2>
+                    <div class="pricing-tiers">
+                        <div class="tier tier-blue animate-slide-in delay-1">
+                            <h3>Commission-Based</h3>
+                            <p class="rate">5-8% per transaction</p>
+                            <p class="best-for">Best for: Small operators, &lt;30 spots</p>
+                            <p class="cost">$160-$400/month</p>
+                            <p class="impact">+$25K-$45K/year</p>
+                        </div>
+                        <div class="tier tier-green featured animate-slide-in delay-2">
+                            <div class="popular-badge">⭐ MOST POPULAR</div>
+                            <h3>Flat Rate</h3>
+                            <p class="rate">$200/Month</p>
+                            <p class="best-for">Best for: Most garages, 30-75 spots</p>
+                            <p class="features">Unlimited transactions, priority support</p>
+                            <p class="impact">+$65K-$95K/year</p>
+                        </div>
+                        <div class="tier tier-gold animate-slide-in delay-3">
+                            <h3>Enterprise Custom</h3>
+                            <p class="rate">Custom Pricing</p>
+                            <p class="best-for">Best for: Multi-location, 100+ spots</p>
+                            <p class="features">Volume discounts, dedicated manager</p>
+                            <p class="impact">+$100K-$200K per location</p>
+                        </div>
+                    </div>
+                    <div class="value-equation animate-fade-in delay-4">
+                        Pay $2,400/year → Get $85K+ profit = <span class="highlight">$35 return per $1</span>
+                    </div>
+                    <div class="guarantees">
+                        <span class="guarantee-badge">90-Day Money-Back</span>
+                        <span class="guarantee-badge">No Contracts</span>
+                        <span class="guarantee-badge">Free Setup</span>
+                        <span class="guarantee-badge">24/7 Support</span>
+                    </div>
+                    <div class="payback-badge animate-pulse delay-5">Payback Period: 10-12 Days</div>
+                </div>
+            </div>
+
+            <!-- Slide 13: Competitive Comparison -->
+            <div class="slide" data-slide="13">
+                <div class="slide-content slide-13">
+                    <h2 class="slide-title animate-fade-in">Why Garage Owners Choose CPS</h2>
+                    <div class="comparison-table">
+                        <div class="table-header">
+                            <div class="col">Feature</div>
+                            <div class="col cps-col">CPS</div>
+                            <div class="col">SpotHero</div>
+                            <div class="col">ParkWhiz</div>
+                            <div class="col">ParkMobile</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="col">Owner Focus</div>
+                            <div class="col cps-col">✓</div>
+                            <div class="col">❌</div>
+                            <div class="col">❌</div>
+                            <div class="col">❌</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="col">Real-Time Tracking</div>
+                            <div class="col cps-col">✓</div>
+                            <div class="col">⚠️</div>
+                            <div class="col">❌</div>
+                            <div class="col">⚠️</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="col">Revenue Analytics</div>
+                            <div class="col cps-col">✓</div>
+                            <div class="col">❌</div>
+                            <div class="col">❌</div>
+                            <div class="col">❌</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="col">Pricing Control</div>
+                            <div class="col cps-col">✓</div>
+                            <div class="col">⚠️</div>
+                            <div class="col">⚠️</div>
+                            <div class="col">❌</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="col">Customer Data</div>
+                            <div class="col cps-col">✓</div>
+                            <div class="col">❌</div>
+                            <div class="col">❌</div>
+                            <div class="col">❌</div>
+                        </div>
+                    </div>
+                    <div class="score-comparison">
+                        <div class="score cps-score">CPS: 8/8 Perfect</div>
+                        <div class="score competitor-score">Competitors: 3/8 Average</div>
+                    </div>
+                    <div class="tagline animate-fade-in delay-2">
+                        CPS: Built for OWNERS. Competitors: Built for USERS.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 14: Case Studies -->
+            <div class="slide" data-slide="14">
+                <div class="slide-content slide-14">
+                    <h2 class="slide-title animate-fade-in">Real Garages. Real Results.</h2>
+                    <div class="case-studies-grid">
+                        <div class="case-card animate-fade-in delay-1">
+                            <h3>Brooklyn Heights</h3>
+                            <p class="spots">45 spots</p>
+                            <div class="before-after-bar">
+                                <div class="before-bar">$18,500/mo</div>
+                                <div class="after-bar">$26,100/mo</div>
+                            </div>
+                            <p class="increase">+$7,600/month</p>
+                            <p class="annual">+$91,200/year</p>
+                            <p class="quote">"Eliminated night attendant, added memberships"</p>
+                        </div>
+                        <div class="case-card animate-fade-in delay-2">
+                            <h3>Manhattan Midtown</h3>
+                            <p class="spots">60 spots</p>
+                            <div class="before-after-bar">
+                                <div class="before-bar">$32,000/mo</div>
+                                <div class="after-bar">$47,800/mo</div>
+                            </div>
+                            <p class="increase">+$15,800/month</p>
+                            <p class="annual">+$189,600/year</p>
+                            <p class="quote">"Analytics showed underpricing, revenue exploded"</p>
+                        </div>
+                        <div class="case-card animate-fade-in delay-3">
+                            <h3>Queens Plaza</h3>
+                            <p class="spots">50 spots</p>
+                            <div class="before-after-bar">
+                                <div class="before-bar">$22,000/mo</div>
+                                <div class="after-bar">$31,400/mo</div>
+                            </div>
+                            <p class="increase">+$9,400/month</p>
+                            <p class="annual">+$112,800/year</p>
+                            <p class="quote">"Deploying to other 2 locations"</p>
+                        </div>
+                        <div class="case-card animate-fade-in delay-4">
+                            <h3>Williamsburg</h3>
+                            <p class="spots">35 spots</p>
+                            <div class="before-after-bar">
+                                <div class="before-bar">$14,000/mo</div>
+                                <div class="after-bar">$21,700/mo</div>
+                            </div>
+                            <p class="increase">+$7,700/month</p>
+                            <p class="annual">+$92,400/year</p>
+                            <p class="quote">"Reviews went from 3.2 to 4.7 stars"</p>
+                        </div>
+                        <div class="case-card animate-fade-in delay-5">
+                            <h3>Bronx Medical</h3>
+                            <p class="spots">75 spots</p>
+                            <div class="before-after-bar">
+                                <div class="before-bar">$28,000/mo</div>
+                                <div class="after-bar">$41,500/mo</div>
+                            </div>
+                            <p class="increase">+$13,500/month</p>
+                            <p class="annual">+$162,000/year</p>
+                            <p class="quote">"Tapped evening event parking revenue"</p>
+                        </div>
+                    </div>
+                    <div class="average-banner animate-pulse delay-6">
+                        Average Increase: $10,600/month ($127,200/year)
+                    </div>
+                    <div class="bottom-stats">
+                        47 NYC garages | $4.8M+ generated | 97% retention | 4.9/5 satisfaction
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 15: Implementation Timeline -->
+            <div class="slide" data-slide="15">
+                <div class="slide-content slide-15">
+                    <h2 class="slide-title animate-fade-in">From Setup to Profit in 6 Weeks</h2>
+                    <div class="timeline">
+                        <div class="timeline-phase blue animate-slide-in delay-1">
+                            <h4>Week 1</h4>
+                            <p class="phase-name">Discovery &amp; Setup</p>
+                            <p>Owner: 2 hours | CPS: Everything</p>
+                        </div>
+                        <div class="timeline-phase green animate-slide-in delay-2">
+                            <h4>Week 2</h4>
+                            <p class="phase-name">Integration &amp; Testing</p>
+                            <p>Owner: 1 hour | CPS: All technical</p>
+                        </div>
+                        <div class="timeline-phase orange animate-slide-in delay-3">
+                            <h4>Week 3</h4>
+                            <p class="phase-name">Training &amp; Launch Prep</p>
+                            <p>Owner: 3 hours | CPS: All training</p>
+                        </div>
+                        <div class="timeline-phase yellow animate-slide-in delay-4">
+                            <h4>Week 4</h4>
+                            <p class="phase-name">Soft Launch</p>
+                            <p>Owner: Daily checks | CPS: Active monitoring</p>
+                        </div>
+                        <div class="timeline-phase green animate-slide-in delay-5">
+                            <h4>Weeks 5-6</h4>
+                            <p class="phase-name">Full Optimization</p>
+                            <p>Owner: Enjoy profits | CPS: Ongoing support</p>
+                        </div>
+                        <div class="timeline-phase gold animate-slide-in delay-6">
+                            <h4>Ongoing</h4>
+                            <p class="phase-name">Success &amp; Support</p>
+                            <p>24/7 support, quarterly reviews</p>
+                        </div>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar animate-fill"></div>
+                        <span class="progress-label">PROFIT MODE</span>
+                    </div>
+                    <div class="time-stats">
+                        Total owner time: 6-8 hours | CPS team time: 60+ hours
+                    </div>
+                    <div class="result-badge animate-fade-in delay-7">
+                        Week 6: +$5K-$8K profit typically achieved
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 16: Guarantees -->
+            <div class="slide" data-slide="16">
+                <div class="slide-content slide-16">
+                    <h2 class="slide-title animate-fade-in">Zero Risk. All Reward.</h2>
+                    <div class="shield-container">
+                        <div class="central-shield animate-pulse">100%<br>SATISFACTION<br>GUARANTEED</div>
+                        <div class="guarantee-orbit">
+                            <div class="guarantee-badge green animate-orbit delay-1">
+                                <strong>90-Day Money-Back</strong>
+                                <span>$5K profit or full refund</span>
+                            </div>
+                            <div class="guarantee-badge blue animate-orbit delay-2">
+                                <strong>Zero Contracts</strong>
+                                <span>Month-to-month, cancel anytime</span>
+                            </div>
+                            <div class="guarantee-badge orange animate-orbit delay-3">
+                                <strong>Free Setup</strong>
+                                <span>$1,500 value included</span>
+                            </div>
+                            <div class="guarantee-badge purple animate-orbit delay-4">
+                                <strong>99.9% Uptime</strong>
+                                <span>Guaranteed or free month</span>
+                            </div>
+                            <div class="guarantee-badge red animate-orbit delay-5">
+                                <strong>Data Security</strong>
+                                <span>Bank-level encryption</span>
+                            </div>
+                            <div class="guarantee-badge gold animate-orbit delay-6">
+                                <strong>Profit or Free</strong>
+                                <span>Month 4 free until profit</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="risk-reward">
+                        <div class="risk">Your Risk: $0</div>
+                        <div class="vs">→</div>
+                        <div class="reward">Your Reward: $85K-$150K/year</div>
+                    </div>
+                    <div class="trust-badges">
+                        <span>BBB A+</span> | <span>SOC 2</span> | <span>PCI DSS</span> | <span>GDPR</span> | <span>256-bit SSL</span>
+                    </div>
+                    <div class="tagline animate-fade-in delay-7">We Succeed ONLY When You Succeed</div>
+                </div>
+            </div>
+
+            <!-- Slide 17: Call to Action -->
+            <div class="slide" data-slide="17">
+                <div class="slide-content slide-17">
+                    <h2 class="slide-title animate-fade-in">Your $85,000+ Profit Increase Starts Today</h2>
+                    <div class="urgency-banner animate-pulse">
+                        Limited: 12 Garage Onboarding Slots This Month | <span class="remaining">3 REMAINING</span>
+                    </div>
+                    <button class="cta-button animate-glow">
+                        SCHEDULE YOUR FREE PROFIT ANALYSIS CALL
+                    </button>
+                    <p class="cta-subtitle">Free 30-Minute Consultation | Zero Obligation | $5,000+ Value</p>
+                    <div class="contact-methods">
+                        <div class="contact-item animate-slide-in delay-1">
+                            <div class="contact-icon">🌐</div>
+                            <strong>ONLINE</strong>
+                            <p>creativeparkingsolutions.com/getstarted</p>
+                        </div>
+                        <div class="contact-item animate-slide-in delay-2">
+                            <div class="contact-icon">📞</div>
+                            <strong>CALL</strong>
+                            <p>1-800-CPS-PARK (277-7275)</p>
+                        </div>
+                        <div class="contact-item animate-slide-in delay-3">
+                            <div class="contact-icon">✉️</div>
+                            <strong>EMAIL</strong>
+                            <p>owners@cpsparking.com</p>
+                        </div>
+                    </div>
+                    <div class="bonus-box animate-bounce delay-4">
+                        <h3>EARLY ADOPTER SPECIAL: Book This Week</h3>
+                        <p>✓ 2 Months Free ($400 value)</p>
+                        <p>✓ Premium Analytics Package ($150/month value)</p>
+                        <p class="expires">Expires: This Friday</p>
+                    </div>
+                    <div class="stats-bar">
+                        47 garages profiting | $4.8M+ generated | 4.9/5 satisfaction
+                    </div>
+                    <div class="power-statement animate-pulse delay-5">
+                        Every Day You Wait = $235-$330 in Lost Profit
+                    </div>
+                    <p class="subtext">Your competitors are already using CPS</p>
+                    <p class="website-footer">creativeparkingsolutions.com</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide Indicators -->
+        <div class="slide-indicators" id="slideIndicators"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
